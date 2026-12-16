@@ -52,7 +52,3 @@ jupyter notebook GAN_final_project.ipynb
 Internet Topology Zoo (Knight и др., 2011) из пакета [topohub](https://github.com/piotrjurkiewicz/topohub) 1.5.1, лицензия пакета MIT. 198 карт сетей операторов. Разбиение сделано по операторам до обучения, тест использован один раз.
 
 Карты в `artifacts/synth.pkl` **синтетические** и не описывают настоящие сети.
-
-## Использование ИИ
-
-Claude (Anthropic) использован для выбора темы, написания кода, запуска экспериментов, подготовки отчёта и слайдов.
